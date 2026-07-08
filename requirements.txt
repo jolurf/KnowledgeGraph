@@ -1,0 +1,18 @@
+# knowledge graph SIH/DATASUS
+# gerado para Python >= 3.10
+
+# grafo
+kuzu>=0.7.0
+
+# dados
+duckdb>=1.1.0
+pandas>=2.0.0
+pyarrow>=14.0.0
+
+# LLM + orquestração
+langchain-core>=0.3.0
+langchain-openai>=0.2.0
+langgraph>=0.2.0
+
+# interface
+streamlit>=1.35.0
